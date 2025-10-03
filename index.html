@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>La Patisserie d'Isabelle</title>
+    <style>
+    
+    body {
+      background-color: #ffe6f0;
+      font-family: "Snell Roundhand", "Brush Script MT", cursive;
+      text-align: center;
+      color: #b30059;
+      padding: 20px;
+    }
+    
+    h1 {
+      font-size: 3.2rem;
+      margin-bottom: 20px;
+      color: #cc0066;
+      text-shadow: 1px 1px #fff;
+    }
+
+    .menu-box {
+      background: linear-gradient(#fffdfd, #fff0f5);
+      border: 3px solid #ff99cc;
+      border-radius: 30px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 25px;
+    }
+
+    h3 {
+      font-size: 1.8rem;
+      margin-top: 25px;
+      margin-bottom: 10px;
+      color: #993366;
+    }
+
+    input[type="checkbox"] {
+      margin: 8px;
+      accent-color: #ff80bf;
+      transform: scale(1.2);
+    }
+
+    input[type="text"] {
+      width: 80%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 2px solid #ff99cc;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      background-color: #fff0f5;
+      text-align: center;
+      font-family: "Snell Roundhand", "Brush Script MT", cursive;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      font-size: 1.4rem;
+      background-color: #ffb6c1;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      color: #fff;
+      font-family: "Snell Roundhand", "Brush Script MT", cursive;
+      transition: all 0.3s ease;
+    }
+
+    #order_output1, #order_output2, #order_output3, #show {
+      margin-top: 15px;
+      font-size: 1.3rem;
+      color: #660033;
+    }
+
+    </style>
+</head>
+<body>
+    <h1>La Patisserie d'Isabelle</h1>
+
+<div class="menu-box">
+
+    <h3>Menu:</h3>
+    <input type="checkbox" id="item1" value=160>Pain au chocolat<br>
+    <input type="checkbox" id="item2" value=200>Tiramisu<br>
+    <input type="checkbox" id="item3" value=190>Macarons<br>
+    <input type="checkbox" id="item4" value=170>Chocolat chaud<br>
+    <input type="checkbox" id="item5" value=170>Café au lait<br>
+
+    <h3>Customer Details:</h3>
+    <input type="text" id="customer" placeholder="Customer Name"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact_number" placeholder="Contact Number"><br>
+    
+    <button type="submit" py-click="create_order" onclick="order()">Create Order</button><br><br>
+    
+    <div id="order_output1"></div>
+    <div id="order_output2"></div>
+    <div id="order_output3"></div>
+    <div id="show"></div>
+</div>
+    
+    <script type="py" src="main.py"></script>
+</body>
+</html>
